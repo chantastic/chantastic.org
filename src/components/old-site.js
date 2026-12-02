@@ -83,7 +83,7 @@ export default function() {
 
         <ul style={{ listStyleType: 'none' }}>
           <li>
-            <OutboundA href="https://reactpodcast.com">React Podcast</OutboundA>
+            <OutboundA href="https://chantastic.fm">React Podcast</OutboundA>
             <span> — React stuff</span>
           </li>
           <li>
